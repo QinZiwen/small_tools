@@ -1,0 +1,5 @@
+add_executable(memory_mountain memory_mountain.c)
+target_compile_features(memory_mountain PRIVATE c_std_11)
+target_compile_options(memory_mountain PRIVATE -O2 -Wall -Wextra)
+find_package(Threads REQUIRED)
+target_link_libraries(memory_mountain PRIVATE Threads::Threads)
